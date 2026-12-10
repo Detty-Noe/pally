@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  --background: #f7faf7;
+  --background: #f4faf5;
   --foreground: #0c1a10;
   --card: #ffffff;
   --muted: #e6f0e8;
   --primary: #0d5c2e;
   --primary-foreground: #f0fdf4;
-  --accent: #d4a017;
+  --accent: #c9a227;
   --accent-foreground: #1a1200;
   --border: #cfe0d3;
   --ring: #0d5c2e;
@@ -22,35 +22,14 @@
   --muted: #1a241c;
   --primary: #22c55e;
   --primary-foreground: #052e16;
-  --accent: #f0c14b;
+  --accent: #e8c547;
   --accent-foreground: #1a1200;
   --border: #243028;
   --ring: #22c55e;
 }
 
 html, body {
-  background-color: #f7faf7;
-  color: #0c1a10;
+  background-color: var(--background);
+  color: var(--foreground);
   min-height: 100%;
-}
-
-.dark body, .dark html {
-  background-color: #0a0f0c;
-  color: #e8f0ea;
-}
-
-.motif-bg {
-  background-color: #f7faf7;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23d4a017' stroke-width='1.2' opacity='0.12'%3E%3Cpath d='M100 20 L120 70 L175 70 L130 105 L148 160 L100 128 L52 160 L70 105 L25 70 L80 70 Z'/%3E%3Ccircle cx='100' cy='100' r='55'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 160px 160px;
-}
-
-.dark .motif-bg {
-  background-color: #0a0f0c;
-}
-
-.pattern-overlay {
-  background-image:
-    radial-gradient(circle at 15% 20%, rgba(13, 92, 46, 0.06) 0%, transparent 42%),
-    radial-gradient(circle at 85% 75%, rgba(212, 160, 23, 0.05) 0%, transparent 40%);
 }
