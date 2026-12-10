@@ -60,7 +60,7 @@ export default function ChatPage() {
       <header className="sticky top-0 z-20 bg-background/90 backdrop-blur border-b border-border">
         <div className="max-w-lg mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <Link href={`/rides/${id}`} className="text-sm text-foreground/60">
+            <Link href="/rides" className="text-sm text-foreground/60">
               ←
             </Link>
             <div>
